@@ -126,7 +126,7 @@ Repo hiện có mã `L3B` trong tên, khác mẫu `L34` được hướng dẫn.
 
 ## AI, tài liệu tham khảo và khó khăn
 
-Công cụ hỗ trợ: OpenAI Codex. Codex đọc yêu cầu, triển khai bốn module, viết test cá nhân, chạy lệnh kiểm tra/benchmark, sửa lỗi, tổng hợp báo cáo và thao tác Git theo yêu cầu. Báo cáo này công khai mức hỗ trợ đó, không coi đây là bằng chứng học viên đã tự viết toàn bộ code hoặc đã tự kiểm chứng độc lập. Theo `docs/RULES.md`, học viên cần đọc lại, tự chạy, hiểu và giải thích bài, đồng thời kiểm tra mức hỗ trợ AI này có được giảng viên chấp nhận hay không.
+Công cụ hỗ trợ: OpenAI Codex. Hỗ trợ giải thích đề, gợi ý hướng đi và viết code. Báo cáo này công khai mức hỗ trợ đó, không coi đây là bằng chứng học viên đã tự viết toàn bộ code hoặc đã tự kiểm chứng độc lập. Theo `docs/RULES.md`, học viên cần đọc lại, tự chạy, hiểu và giải thích bài, đồng thời kiểm tra mức hỗ trợ AI này có được giảng viên chấp nhận hay không.
 
 Nguồn sử dụng là tài liệu có sẵn trong repo: [contracts](../../docs/contracts.md), [checkpoints](../../docs/CHECKPOINTS.md), [rubric](../../docs/RUBRIC.md), [quy định](../../docs/RULES.md), [nộp bài](../../docs/SUBMISSION.md); scaffold và helper `config.py`, `vi_text.py`, `model_provider.py`. Không dùng lời giải bên ngoài hay dịch vụ live. Nội dung news trong dataset chỉ là dữ liệu mô phỏng, không được kiểm chứng như thông tin thời sự.
 
