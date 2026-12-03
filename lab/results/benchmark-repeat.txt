@@ -1,0 +1,16 @@
+## Standard
+Conversations: 10; turns: 101; recall questions: 14
+Threshold: 600; keep messages: 4
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---:|---:|---:|---:|---:|---:|
+| Baseline | 2502 | 11394 | 0.0000 | 0.0000 | 0 | 0 |
+| Advanced | 2809 | 19241 | 1.0000 | 5.0000 | 297 | 0 |
+
+## Long-context Stress
+Conversations: 1; turns: 16; recall questions: 3
+Threshold: 600; keep messages: 4
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---:|---:|---:|---:|---:|---:|
+| Baseline | 2636 | 22131 | 0.0000 | 0.0000 | 0 | 0 |
+| Advanced | 2677 | 9269 | 1.0000 | 5.0000 | 415 | 13 |
+
